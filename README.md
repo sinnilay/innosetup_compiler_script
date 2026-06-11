@@ -1,0 +1,1 @@
+# innosetup_compiler_script
